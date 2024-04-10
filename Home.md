@@ -1,5 +1,5 @@
 # texttoolspy
-**Current version: 0.0.3**
+**Current version: 0.0.4**
 ```pip
 pip install texttoolspy
 ```
