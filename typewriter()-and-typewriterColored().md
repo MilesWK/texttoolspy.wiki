@@ -1,13 +1,13 @@
-# `type()` and `typeColored()`
+# `typewriter()` and `typewriterColored()`
 
-**type()**
+**typewriter()**
 
 Usage: `type(string, speed=5, linebreak=True)`
 
 This function types a string across the screen. Example usage:
 ```python
 import texttoolspy as ttp
-ttp.type("Hi! This will be typed across the screen")
+ttp.typewriter("Hi! This will be typed across the screen")
 ```
 This prints the string letter by letter at speed 5.
 
@@ -15,20 +15,20 @@ This prints the string letter by letter at speed 5.
 
 - `speed:` the speed at which the text will be typed
 
-- `linebreak:` whether a linebreak will be put at the end or not. This is useful if also using `typeColored()`
+- `linebreak:` whether a linebreak will be put at the end or not. This is useful if also using `typewriterColored()`
 
-**typeColored()**
+**typewriterColored()**
 
-Usage: `typeColored(string, speed=5, color="white", linebreak=True)`
-This has the same functionality as `type()` but has the ability to have different colors.
+Usage: `typewriterColored(string, color="white", speed=5, linebreak=True)`
+This has the same functionality as `typewriter()` but has the ability to have different colors.
 
 Example:
 ```python
 import texttoolspy as ttp
 
-ttp.typeColored("Hi! ", 5, "white", False)
-ttp.typeColored("Hello! ", 5, "blue", False)
-ttp.typeColored("Bye! ", 5, "magenta", True)
+ttp.typewriterColored("Hi! ", 5, "white", False)
+ttp.typewriterColored("Hello! ", 5, "blue", False)
+ttp.typewriterColored("Bye! ", 5, "magenta", True)
 ```
 Output:
 
@@ -39,7 +39,7 @@ Since we have linebreak on the first two functions set to false, it will not sta
 - `string:` the string that will be printed
 - `speed:` the speed at which the text will be typed
 - `color:` the color at which the string will be printed. See the "Available colors" list below.
-- `linebreak:` whether a linebreak will be put at the end or not. This is useful if also using `typeColored()`
+- `linebreak:` whether a linebreak will be put at the end or not. This is useful if also using `typewriterColored()`
 
 Available colors: 
 
