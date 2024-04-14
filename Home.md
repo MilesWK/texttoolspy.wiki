@@ -1,5 +1,8 @@
-# texttoolspy
-**Current version: 0.0.7**
+# Texttoolspy
+![image](https://d25lcipzij17d.cloudfront.net/badge.svg?id=py&r=r&ts=1683906897&type=6e&v=0.0.7&x2=0)
+[![PyPI - License](https://img.shields.io/pypi/l/texttoolspy)](https://pypi.org/project/texttoolspy/)
+[![PyPI - Python Version](https://img.shields.io/pypi/pyversions/texttoolspy)](https://pypi.org/project/texttoolspy/)
+[![PyPI status](https://img.shields.io/pypi/status/texttoolspy.svg)](https://pypi.python.org/pypi/texttoolspy/)
 ```pip
 pip install texttoolspy
 ```
