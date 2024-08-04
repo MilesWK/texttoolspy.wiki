@@ -15,4 +15,4 @@ Texttoolspy (texttools) is a simple module that gives you some responsive "widge
 Directory:
 
 - [Menu()](https://github.com/MilesWK/texttoolspy/wiki/menu)
-- [Typewriter() and TypewriterColored()](https://github.com/MilesWK/texttoolspy/wiki/type()-and-typeColored())
+- [Typewriter() and TypewriterColored()](https://github.com/MilesWK/texttoolspy/wiki/typewriter()-and-typewriterColored()#typewriter-and-typewritercolored)
